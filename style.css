@@ -1,0 +1,146 @@
+/* ===== RESET ===== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    font-family: "Segoe UI", sans-serif;
+
+    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+
+    color: #18181b;
+}
+
+/* ===== TÍTULO ===== */
+h1{
+    margin-bottom: 10px;
+
+    font-size: 34px;
+    font-weight: 700;
+
+    color: #312e81;
+}
+
+/* ===== TEXTO ===== */
+p{
+    margin-bottom: 30px;
+
+    color: #52525b;
+    font-size: 16px;
+}
+
+/* ===== INPUTS ===== */
+input{
+    width: 320px;
+
+    padding: 15px 18px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #d4d4d8;
+    border-radius: 14px;
+
+    background-color: #ffffff;
+
+    font-size: 15px;
+    color: #18181b;
+
+    outline: none;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.2s ease;
+}
+
+/* Placeholder */
+input::placeholder{
+    color: #a1a1aa;
+}
+
+/* Hover */
+input:hover{
+    border-color: #a5b4fc;
+}
+
+/* Focus */
+input:focus{
+    border-color: #6366f1;
+
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.15);
+
+    transform: translateY(-1px);
+}
+
+/* ===== BOTÕES ===== */
+button{
+    width: 320px;
+
+    padding: 14px 18px;
+
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 14px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.25s ease,
+        opacity 0.25s ease;
+}
+
+/* ===== BOTÃO ENTRAR ===== */
+#btn-entrar{
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+
+    color: white;
+
+    box-shadow:
+        0 8px 20px rgba(99, 102, 241, 0.25);
+}
+
+#btn-entrar:hover{
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(99, 102, 241, 0.35);
+}
+
+#btn-entrar:active{
+    transform: scale(0.98);
+}
+
+/* ===== BOTÃO MOSTRAR SENHA ===== */
+#btn-mostrar-senha{
+    background-color: #ffffff;
+
+    color: #27272a;
+
+    border: 1px solid #d4d4d8;
+}
+
+#btn-mostrar-senha:hover{
+    background-color: #f4f4f5;
+
+    transform: translateY(-1px);
+}
+
+#btn-mostrar-senha:active{
+    transform: scale(0.98);
+}

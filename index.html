@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>APP Alerta</title>
+</head>
+</body>
+<body>
+  <h1>App GitHub</h1>
+  <p>Bem-vindo ao repositório do App Alerta!</p>
+
+  <input id="usuario" type="text" placeholder="Digite o seu usuário">
+  <input id="senha-usuario" type="password" placeholder="Digite a sua senha">
+  <button id="btn-entrar">Entrar</button>
+  <button id="btn-mostrar-senha">Mostrar senha</button>
+
+  <script>
+    const btnEntrar = document.getElementById('btn-entrar');
+    const btnMostrarSenha = document.getElementById('btn-mostrar-senha');
+
+    function validarLogin() {
+      const usuario = document.getElementById('usuario').value;
+      const senha = document.getElementById('senha-usuario').value;
+
+      if (usuario === 'diogowow' && senha === 'diogo123') {
+        alert('Login bem-sucedido!');
+      } else {
+        alert('Usuário ou senha incorretos. Tente novamente.');
+      }
+    }
+
+    btnEntrar.addEventListener('click', validarLogin);
+    btnMostrarSenha.addEventListener('click', function() {
+      const senhaInput = document.getElementById('senha-usuario');
+      if (senhaInput.type === 'password') {
+        senhaInput.type = 'text';
+      } else {
+        senhaInput.type = 'password';
+      }
+    });
+  </script>
+</body>
+</html>
